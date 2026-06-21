@@ -1,0 +1,7 @@
+ethna@gmail.com --> VALID
+susmi@gmail.com --> VALID
+.ethna@gmail.com --> INVALID
+@example.com --> INVALID
+email@example.com --> VALID
+email@example@example.com --> INVALID
+plainaddress --> INVALID
